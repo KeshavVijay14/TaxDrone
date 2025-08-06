@@ -11,6 +11,7 @@ import Cart from "./pages/cart";
 import Checkout from "./pages/checkout";  
 import SignIn from "./pages/auth/signIn";  
 import Profile from "./pages/auth/profile"; 
+import PaymentSuccess from "./pages/payment/PaymentSuccess";
 import NotFound from "./pages/NotFound";
 
 // Load Clerk publishable key from env
@@ -40,6 +41,7 @@ const App = () => (
               <Route path="/plans/:planName" element={<PlanDetail />} />
               <Route path="/cart" element={<Cart />} />
               <Route path="/checkout" element={<ProtectedRoute><Checkout /></ProtectedRoute>} />
+              <Route path="/payment-success" element={<ProtectedRoute><PaymentSuccess /></ProtectedRoute>} />
               <Route path="/sign-in" element={<SignIn />} />
               <Route path="/profile" element={<Profile />} />
               <Route path="*" element={<NotFound />} />
